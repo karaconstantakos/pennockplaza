@@ -57,6 +57,8 @@ a{color:inherit;}
 .nav-links{display:flex; align-items:center; gap:22px;}
 .nav-links a{font-family:var(--font-mono); font-size:12.5px; letter-spacing:.04em; color:#c7d3d1; text-decoration:none;}
 .nav-links a:hover{color:#fdfbf7;}
+.social-fb{display:inline-flex; align-items:center; color:#c7d3d1;}
+.social-fb:hover{color:#d9a35e;}
 @media (max-width:760px){ .nav-links a.hide-narrow{display:none;} }
 
 /* ---- hero ---- */
@@ -162,6 +164,9 @@ section{padding-block:64px;}
       <a href="#availability">Availability</a>
       <a class="hide-narrow" href="#gallery">Gallery</a>
       <a class="hide-narrow" href="#location">Location</a>
+      <a class="social-fb" href="https://www.facebook.com/people/Pennock-Plaza/61594419100890/" target="_blank" rel="noopener" aria-label="Pennock Plaza on Facebook" title="Pennock Plaza on Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06c0 5.02 3.657 9.184 8.438 9.94v-7.03H7.898v-2.91h2.54V9.845c0-2.526 1.492-3.922 3.777-3.922 1.094 0 2.238.197 2.238.197v2.475h-1.26c-1.243 0-1.63.775-1.63 1.57v1.885h2.773l-.443 2.91h-2.33V22c4.78-.756 8.437-4.92 8.437-9.94z"/></svg>
+      </a>
       <a href="tel:+15613392440" class="btn btn-brass">Call/Text</a>
     </div>
   </div>
@@ -299,7 +304,13 @@ section{padding-block:64px;}
       <h2>Schedule a tour</h2>
       <p>Reach out to ask about availability or set up a walkthrough.</p>
     </div>
-    <a class="cta" href="tel:+15613392440">561-339-2440</a>
+    <div style="display:flex; flex-direction:column; gap:10px; align-items:flex-end;">
+      <a class="cta" href="tel:+15613392440">561-339-2440</a>
+      <a href="https://www.facebook.com/people/Pennock-Plaza/61594419100890/" target="_blank" rel="noopener" class="btn btn-outline" style="gap:8px;">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.06C22 6.505 17.523 2 12 2S2 6.505 2 12.06c0 5.02 3.657 9.184 8.438 9.94v-7.03H7.898v-2.91h2.54V9.845c0-2.526 1.492-3.922 3.777-3.922 1.094 0 2.238.197 2.238.197v2.475h-1.26c-1.243 0-1.63.775-1.63 1.57v1.885h2.773l-.443 2.91h-2.33V22c4.78-.756 8.437-4.92 8.437-9.94z"/></svg>
+        Follow on Facebook
+      </a>
+    </div>
   </div>
   <div class="foot-fine">27 N. Pennock Ln · Jupiter, FL 33458 · Information deemed reliable but not guaranteed; independently verify square footage, terms, and availability.</div>
 </footer>
